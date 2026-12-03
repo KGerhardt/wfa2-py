@@ -1,0 +1,7 @@
+/target
+__pycache__/
+*.so
+*.pyd
+.pytest_cache/
+dist/
+Cargo.lock.bak

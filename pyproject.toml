@@ -1,0 +1,30 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+
+[project]
+name = "wfa2-py"
+description = "WFA2-lib wavefront alignment for Python; drop-in for the common pywfa API"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Kenji Gerhardt" }]
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Rust",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+]
+dynamic = ["version"]
+
+[project.urls]
+Repository = "https://github.com/KGerhardt/wfa2-py"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.maturin]
+python-source = "python"
+module-name = "wfa2py._core"
+features = ["pyo3/extension-module"]

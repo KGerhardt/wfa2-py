@@ -15,6 +15,15 @@ Why it exists:
   and Apple Silicon). WFA2-lib is compiled into the wheel, without OpenMP or
   `-march=native`.
 
+## Install
+
+```
+conda install -c conda-forge -c bioconda wfa2-py
+```
+
+(bioconda recipe pending). Wheels for each release are also attached to the
+[GitHub releases](https://github.com/KGerhardt/wfa2-py/releases).
+
 ## Usage
 
 ```python
